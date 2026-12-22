@@ -10,7 +10,9 @@ sauna_cost(gear, week, kwh, rate, alt, months = 36)
 \item{kwh}{Kilowatt-hours per session.}
 \item{rate}{Electric rate in dollars per kWh.}
 \item{alt}{Alternative per-visit cost.}
-\item{months}{Amortization window in months.}
+\item{months}{Amortization window in months. Must cover at least one
+session at the given \code{week} rate, otherwise \code{sauna_cost()} stops
+with an error.}
 }
 \value{A list: sessions per year and in window, utility and amortized cost
 per session, break-even visit count.}
